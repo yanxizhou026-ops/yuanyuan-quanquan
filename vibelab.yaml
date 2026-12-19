@@ -1,0 +1,33 @@
+app:
+  id: "7720710933437366314"
+  name: "圆圆圈圈"
+  slogan: "1977 年的粗野主义旅馆里，有一台装着未来的扭蛋机"
+  description: |-
+    【PICO Space Program 参赛作品】
+    1977 年的粗野主义旅馆被装进一台桌面扭蛋机。启动后先出现一张 Tripo 建模的实体纸张：轻抚机器，第一张粗野主义简述纸才会弹出；随后翻页读到“机器里装着更多美好”，从上往下扳动黄铜把手，第一颗胶囊滚出。第一颗扭蛋后，中央弹出“复古未来主义的起源”纸，右侧 7 张、左侧 2 张 16:9 图片纸可轻触滑动查看，卧室纸靠在起源纸上。全部文案与案例都印在可交互的纸张上。
+  tags:
+    - vibelab_server_vibe_app_tag_media_entertainment
+  category: game
+  icon: release_assets/icon_1024.jpg
+  landscape: release_assets/landscape_2560.jpg
+  detail_images:
+    - release_assets/detail_01_2560.jpg
+    - release_assets/detail_02_2560.jpg
+  videos: []
+
+version:
+  name: "1.0.0"
+  notes: "首次提交：Tripo 实体纸张、轻抚机器触发、粗野主义纸张叙事、从上往下扳动把手与出蛋音效、第一颗扭蛋后的起源纸和 7+2 张 16:9 图片纸画廊。"
+  contact_email: ""
+  review_notes: "PICO Space Program 2026 Track 2 Volume Space。建议按以下路径体验：初始引导纸 → 轻抚机器 → 三张粗野主义叙事纸 → 从上往下扳动黄铜把手 → 胶囊滚出 → 第一颗扭蛋后中央起源纸、右侧 7 张、左侧 2 张图片纸；轻触左右纸堆可滑动，卧室纸初始靠在起源纸上。"
+
+build:
+  repo_url: "https://github.com/yanxizhou026-ops/yuanyuan-quanquan"
+  repo_visibility: public
+  tech_stack: unity
+  ai_tool: custom
+  ai_model: "DeepSeek"
+  features:
+    - hand_tracking
+    - mixed_reality
+  teammates: []
